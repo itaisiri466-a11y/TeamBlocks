@@ -12,6 +12,13 @@ Windows may warn that it does not know the program, because it is not signed by 
 
 To build together, you both need TeamBlocks. Open a world, press **Invite friend**, and your friend accepts the invite in Steam.
 
+## New in version 4.5
+
+- Sound block: a box that your song comes from. Add > Objects > Sound block
+- It starts when you press Play, when somebody walks in, with a click, or from a script. Show it or hide it
+- Groups move as one: move one thing, and everything in the group comes along, also lights, and also in Play
+- Groups from before: click the group and turn on Moves as one
+
 ## New in version 4.4
 
 - Drag a box with the mouse to select everything in it
