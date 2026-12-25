@@ -12,6 +12,16 @@ Windows may warn that it does not know the program, because it is not signed by 
 
 To build together, you both need TeamBlocks. Open a world, press **Invite friend**, and your friend accepts the invite in Steam.
 
+## New in version 3
+
+- Tabs along the top: your world, your scripts and your animations
+- Scripts in Lua: right-click a mesh or the world and choose **Add script**
+- 13 ready-made scripts, such as a door, coins and a moving platform
+- Animation tab: set where a mesh is, and TeamBlocks fills in the movement
+- Play runs the scripts, and you and your friend see the same thing
+- Mistakes in a script are shown with the line number
+- New world to start from: Script park
+
 ## New in version 2
 
 - Main menu with all your games, and full screen (F11)
