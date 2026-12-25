@@ -12,6 +12,33 @@ Windows may warn that it does not know the program, because it is not signed by 
 
 To build together, you both need TeamBlocks. Open a world, press **Invite friend**, and your friend accepts the invite in Steam.
 
+## New in version 4.4
+
+- Drag a box with the mouse to select everything in it
+- Move things smoothly, or in steps of the size that you choose. It is in the properties
+- Sky and fog editor: clouds, stars, the sun, and fog with its own colour, also low on the ground
+- 17 new materials, such as marble, sand, ice, gold and lava, and you choose how big the pattern is
+- Reflection box: shiny and metal things show the room around them. Add > Objects > Reflection box
+- Textures from Blender: shiny, metal, bump and glow textures work, also with reflections
+- Soundboard: every sound is a pad. Play them together, slide from A to B, and change them while they play
+- New for sounds: DJ filter, echo, middle tones, left or right, and backwards. Drop several files at once
+- Graphics settings: Fast, Normal or Beautiful, or choose shadows, reflections, textures and more yourself
+- Terrain: make hills, dig valleys and flatten the ground with a brush. Add > Objects > Terrain
+- Paint the ground with sand, rock, snow, dirt, gravel or dark grass. Steep slopes turn into rock by themselves
+- Ready-made landscapes: hills, mountains, an island, or a valley with a river
+- Water with waves, foam and deep places. Press Fill low places with water, and everything you dig is a lake
+- Swim and dive in Play, and loose things sink slowly
+- You and your friend see each other shape the ground live
+- New script words for water: waves and swim
+- Sounds: import a .wav, .mp3 or .ogg file with Add > Sounds, or drop it on the window
+- Change a sound in its own tab: length, volume, speed, bass, treble and fades
+- Ready-made voices: deep, tiny, radio, behind a wall and big bass
+- Put sounds on the timeline of an animation, so they start at the right moment
+- Mouth follows it: a mouth opens and closes together with a voice
+- Sounds get louder when you come closer, and everybody who plays hears them
+- New script words: playSound and stopSound
+- Sound volume in Settings, only for your PC
+
 ## New in version 4.1
 
 - People from Blender keep their bones: drag an arm or a leg in the Animation tab, and the body bends
