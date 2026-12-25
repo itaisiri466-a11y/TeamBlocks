@@ -12,10 +12,20 @@ Windows may warn that it does not know the program, because it is not signed by 
 
 To build together, you both need TeamBlocks. Open a world, press **Invite friend**, and your friend accepts the invite in Steam.
 
+## New in version 4.1
+
+- People from Blender keep their bones: drag an arm or a leg in the Animation tab, and the body bends
+- Models made of several parts can have joints: select one and press Make joints
+- New object Press E: wrap it around something, and a script runs when somebody presses the key
+- Lights, cameras and trigger zones are invisible, with a thin line while you build
+- Put your own lamp from Blender around a light
+- Copy and paste moments in an animation
+- Play starts where you are looking from
+- Player body and spawn point are no longer in the Add menu. Worlds that have them keep working
+
 ## New in version 4
 
-- Build your own player body: Add > Objects > Player body gives you one to start with
-- Objects: camera, light, spawn point, trigger zone, hitbox and particles
+- Objects: camera, light, trigger zone, hitbox and particles
 - Lights that you can point, with shadows and rays that you can see
 - Group blocks into one model, and let blocks fall down with Anchored off
 - Words are suggested while you type a script
