@@ -12,6 +12,16 @@ Windows may warn that it does not know the program, because it is not signed by 
 
 To build together, you both need TeamBlocks. Open a world, press **Invite friend**, and your friend accepts the invite in Steam.
 
+## New in version 4.6
+
+- GUI: make your own main menu, inventory, health bar and messages. Press Add, choose GUI, and lay it out in its own tab
+- Buttons, texts, pictures, bars and panels, with colour, round corners, depth, shadow, edge and 12 ready-made looks
+- Buttons can open and close screens by themselves, and scripts can show, hide and change everything, also for one player
+- The world looks nicer: soft shade in corners, a shine around things that glow, better clouds, grass and bricks. The grid on the floor hides in Play
+- Soft light can be turned off in Settings > Graphics, for a slow PC
+- Terrain and Water are gone from Add > Objects. Worlds that have them still work
+- Fixed: after opening a world, a sound block could forget which song it plays
+
 ## New in version 4.5
 
 - Sound block: a box that your song comes from. Add > Objects > Sound block
