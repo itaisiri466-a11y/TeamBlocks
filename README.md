@@ -12,6 +12,19 @@ Windows may warn that it does not know the program, because it is not signed by 
 
 To build together, you both need TeamBlocks. Open a world, press **Invite friend**, and your friend accepts the invite in Steam.
 
+## New in version 5
+
+- Export: make a program of its own from your game, with its own menu. Press Export at the top
+- Cutscenes: move a camera along a path in its own tab. You see the path, where it looks and what it sees
+- Framing lines for cameras, such as thirds and the golden spiral, and effects: blur, film colours, grain, shake and more
+- Materials of your own: two colours, 9 patterns such as stripes and hexagons, bumps, glow, wear and movement. Change one, and everything that uses it changes too
+- Block scripts: click blocks together instead of typing, like in Scratch. They can talk with Lua scripts
+- Shortcuts in a Lua script: ready pieces of code to copy, such as walking and looking around
+- Real physics: things fall like on Earth (9.8), push each other, roll and tip over. Click Physics in the Explorer to change it
+- Hold Shift while you resize, and all sides grow equally
+- There is no invisible player in Play any more. Give your own person the code Character movement and look
+- Nicer grass, softer shadows and rays of sunlight
+
 ## New in version 4.6
 
 - GUI: make your own main menu, inventory, health bar and messages. Press Add, choose GUI, and lay it out in its own tab
