@@ -12,6 +12,14 @@ Windows may warn that it does not know the program, because it is not signed by 
 
 To build together, you both need TeamBlocks. Open a world, press **Invite friend**, and your friend accepts the invite in Steam.
 
+## New in version 6.1
+
+- Shaders: make graphics of your own. Write them in GLSL, or click them together from blocks, and see them live on a ball, a block, a wall or a small scene
+- A shader can paint a thing, bend it, or change the whole picture. Wear it on meshes, the floor and terrain
+- Give a shader its own sliders, colours and switches. Lua and script blocks can change them too
+- A mistake in a shader is shown at its line or block, and the last version that worked stays on the screen
+- Big worlds run faster, while you build and in Play
+
 ## New in version 6
 
 - Graphics tab: change how your whole game looks. Start from a look or a kind of weather, then change the colours, sun, shadows, sky, fog, lens and style. Also from Lua and blocks
