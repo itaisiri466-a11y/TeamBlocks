@@ -12,6 +12,19 @@ Windows may warn that it does not know the program, because it is not signed by 
 
 To build together, you both need TeamBlocks. Open a world, press **Invite friend**, and your friend accepts the invite in Steam.
 
+## New in version 6
+
+- Graphics tab: change how your whole game looks. Start from a look or a kind of weather, then change the colours, sun, shadows, sky, fog, lens and style. Also from Lua and blocks
+- Rain, snow and wind
+- Character hitbox: connect it to a character, and a script knows what touches it
+- A new editor for screens (GUI): layers, rulers, grid, zoom, align tools, columns, rows and grids, turning, and Try it
+- Switches, sliders and text fields for your screens, and a script for every part with one click
+- More than 200 blocks in 16 groups, such as sound, character, screen, graphics, particles, lists and text
+- Particles: 13 shapes, 9 looks to start from and many more settings, such as bursts, swirl, turning and landing on the ground
+- Sounds change with the distance: choose how they get softer, duller, or echo, and whether walls hold them back
+- The engine looks new: menus at the top, calmer colours, and parts of the properties that you can fold
+- The ready-made screens are gone. You start with an empty one
+
 ## New in version 5.1
 
 - A new start screen: a lake between mountains at sunset, with a cabin, that moves a little with your mouse
