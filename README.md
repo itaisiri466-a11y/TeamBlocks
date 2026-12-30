@@ -12,6 +12,10 @@ Windows may warn that it does not know the program, because it is not signed by 
 
 To build together, you both need TeamBlocks. Open a world, press **Invite friend**, and your friend accepts the invite in Steam.
 
+## New in version 5.1
+
+- A new start screen: a lake between mountains at sunset, with a cabin, that moves a little with your mouse
+
 ## New in version 5
 
 - Export: make a program of its own from your game, with its own menu. Press Export at the top
