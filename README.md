@@ -12,6 +12,17 @@ Windows may warn that it does not know the program, because it is not signed by 
 
 To build together, you both need TeamBlocks. Open a world, press **Invite friend**, and your friend accepts the invite in Steam.
 
+## New in version 6.2
+
+- Input: a new group with more than 30 blocks for keys and the mouse. When somebody presses W, move the thing by 1. Also holding, double presses, two keys together, the mouse wheel and any key
+- Things and groups follow your mouse at once when you move them. No more delay
+- The Graphics tab is smaller and clearer: six short pages, a search box, and a mark at everything you changed
+- Light jumps from one thing to the next, and takes the colour with it
+- Beams of light in the air, a floor and water that work like a mirror, moving light under water, and a glow around bright places
+- Leaves, skin and wax let light through, and leaves move in the wind. Any material of your own can do that too
+- Decals: put a picture or an icon on a wall, the floor or anything else. Find them in Add, Objects
+- Four tones for the whole picture: normal, film, soft and vivid
+
 ## New in version 6.1
 
 - Shaders: make graphics of your own. Write them in GLSL, or click them together from blocks, and see them live on a ball, a block, a wall or a small scene
