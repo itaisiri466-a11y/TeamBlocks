@@ -12,6 +12,17 @@ Windows may warn that it does not know the program, because it is not signed by 
 
 To build together, you both need TeamBlocks. Open a world, press **Invite friend**, and your friend accepts the invite in Steam.
 
+## New in version 6.3
+
+- Fixed: something that hops or plays another animation while you move it no longer floats up or sinks into the floor
+- Animations can stay where they end, so that a hop forward really goes forward. Starting one again while it still plays lets it finish first. You can switch both on or off for every animation
+- Animation tab: type the exact X, Y and Z of a moment, its turn, size and time. See the way it goes in the 3D view, watch it slower, and right-click a moment for more
+- Animation tab, Tools: there and back, backwards, twice as fast or slow, end like the start, only up and down. And four new kinds of movement: slow start, slow end, bounce and springy
+- The block list is calmer: six sections that fold open, small groups, and a search box
+- Blocks for the mouse: when it goes up, down, left or right, slide or turn something with it, and how far it moved
+- About 60 new blocks to make your own game: walk to a place around walls, follow, areas, tags, teams, carry and throw, hold a key for some seconds, see and hear, timers and checkpoints
+- Blocks for animations: repeat one as long as somebody holds a key, and let it finish before it stops
+
 ## New in version 6.2.1
 
 - Fixed: a loose thing with a character hitbox around it began to spin and fly away
