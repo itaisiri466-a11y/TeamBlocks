@@ -12,6 +12,13 @@ Windows may warn that it does not know the program, because it is not signed by 
 
 To build together, you both need TeamBlocks. Open a world, press **Invite friend**, and your friend accepts the invite in Steam.
 
+## New in version 6.2.1
+
+- Fixed: a loose thing with a character hitbox around it began to spin and fly away
+- Fixed: things that blocks or scripts move with real physics went through walls. Now walls stop them, and they stay on the ground
+- Holding a key moves a thing at a steady speed, and it stops when you let go. Two keys at once go together
+- The block move by x y z no longer begins with y 5, which is up
+
 ## New in version 6.2
 
 - Input: a new group with more than 30 blocks for keys and the mouse. When somebody presses W, move the thing by 1. Also holding, double presses, two keys together, the mouse wheel and any key
