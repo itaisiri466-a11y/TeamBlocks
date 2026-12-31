@@ -12,6 +12,13 @@ Windows may warn that it does not know the program, because it is not signed by 
 
 To build together, you both need TeamBlocks. Open a world, press **Invite friend**, and your friend accepts the invite in Steam.
 
+## New in version 6.3.1
+
+- Hold the right mouse button and scroll to zoom in and out, on the sheet with blocks and in the 3D view
+- Choose several blocks at once: hold Shift and drag a blue box around them. Then move, copy, duplicate or delete them together
+- Groups in a block script: right-click the chosen blocks, put them in a group and give it a name, like Walking. Drag a group by its title, fold it, color it, or switch it off
+- Copy blocks or whole groups, and paste them in another block script
+
 ## New in version 6.3
 
 - Fixed: something that hops or plays another animation while you move it no longer floats up or sinks into the floor
