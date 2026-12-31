@@ -12,6 +12,11 @@ Windows may warn that it does not know the program, because it is not signed by 
 
 To build together, you both need TeamBlocks. Open a world, press **Invite friend**, and your friend accepts the invite in Steam.
 
+## New in version 6.3.2
+
+- Hide the mouse and keep it in the middle, and show it again: two new blocks under Mouse, for everybody or for one player
+- Fixed: "move forward" now goes where a group looks after you turned it with blocks or with the mouse
+
 ## New in version 6.3.1
 
 - Hold the right mouse button and scroll to zoom in and out, on the sheet with blocks and in the 3D view
