@@ -12,6 +12,30 @@ Windows may warn that it does not know the program, because it is not signed by 
 
 To build together, you both need TeamBlocks. Open a world, press **Invite friend**, and your friend accepts the invite in Steam.
 
+## New in version 6.4
+
+- Delete a model that you imported from Blender: the X on its picture, under Add, Shapes
+- Move one thing of a group: click it in the Explorer, and only that one moves. Click the group to move all of it
+- Add blocks faster: click a block in the list, and it goes under the chosen one. Or press Space or double click on the sheet, and type what you look for
+- Long lists in blocks have a search box. To choose a key, just press it
+- Own blocks: put blocks under your own name once, and use them everywhere in the script
+- Saving: keep a level or the points of a player for the next time that you play
+- For a story: shake, zoom or cover the picture, type a text letter by letter, and wait until somebody presses a key
+- More blocks: when a player jumps or lands, when one team comes close to another, keep turning, float up and down, stop repeating, only the first time, lists and texts
+- Fixed: a person with bones that you walk as now moves its arms and legs, also on the screen of your friend
+- Fixed: play the animation of a group now also finds the animations of the person in the group
+- A person with bones: Add animation stands at the top of the properties now
+- Fixed: one press of Space is always one jump. Keep holding it and you do not jump again when you land
+- The blocks tab is new: big sections with an icon that you can always see, and under them small coloured groups. Long blocks are no longer cut off, and what a block does stands under the list
+- Basics: the blocks for a first game together. My blocks: give a block a star to keep it there, and it also shows what you used just now
+- Find a block with your own words, such as jump, damage, patrol, inventory or leaderboard
+- New blocks for health: take it, give it, show it in %, and when something or a player has none left
+- New blocks for a bag: every player has their own. Pick things up, take them out, and check if somebody has the key
+- New blocks for points: for teams, who has the most, and a list of all players
+- New blocks for doors: open, close or switch a door that turns around its edge
+- New blocks to walk rounds, shoot, see who comes close, look at something, stand still for a while, put things back at the start, count down, and more
+- To build together, you and your friend both need this version
+
 ## New in version 6.3.2
 
 - Hide the mouse and keep it in the middle, and show it again: two new blocks under Mouse, for everybody or for one player
